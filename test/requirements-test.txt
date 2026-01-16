@@ -1,0 +1,16 @@
+# Test dependencies
+pytest>=7.4.0
+pytest-asyncio>=0.21.0
+pytest-cov>=4.1.0
+pytest-mock>=3.12.0
+coverage>=7.3.0
+
+# For async testing
+asyncio>=3.4.3
+
+# The main application dependencies (also needed for testing)
+telethon>=1.34.0
+python-dotenv>=1.0.0
+pandas>=2.1.4
+openpyxl>=3.1.2
+mcp[cli]
